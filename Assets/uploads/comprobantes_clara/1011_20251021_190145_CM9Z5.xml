@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" Exportacion="01" Fecha="2025-10-16T09:01:13" Folio="534648" FormaPago="04" LugarExpedicion="91190" MetodoPago="PUE" Moneda="MXN" NoCertificado="00001000000702920114" Sello="AItWvL6OvL7lKV/DKNn8tlKTxlGHct6K8GY4B0xiFNciDuCRwgw5FYbwbGuGPxMALNHn52EeFNvtkUgcuw/8wtAyxf6D88dH6fXCdXGPvaLWwNLA5H21zTJ9S5qJGFmQ7uoNn4sjhHJrtWPL14D0lsSqMR6iMhABIyq0Jn87+5ewmbIF9pQr/TwqzIvNKDkjTXKJPzBE1NbAAvEtPHHWkamB2yQWUAMRg/VariJzJb2tNouEItN8O3+1Ql2inz8UNXPwQXXxv4zqltOoMg53gKaM5AVVyGb4a7gtcziNdAFE8SCMGnjddcjO4xrLZoenqolFVOEj7SjPQWPhd8yGKg==" SubTotal="541.55" TipoDeComprobante="I" Total="628.20" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd ">
+    <cfdi:Emisor Nombre="FIBRA HOTELERA" RegimenFiscal="601" Rfc="FHO121005EFA"/>
+    <cfdi:Receptor DomicilioFiscalReceptor="47472" Nombre="LDR SOLUTIONS" RegimenFiscalReceptor="601" Rfc="LSO171005E72" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto Cantidad="1.00" ClaveProdServ="90101501" ClaveUnidad="E48" Descripcion="RESTAURANTE" Importe="541.55" ObjetoImp="02" Unidad="SERVICIO" ValorUnitario="541.55">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="541.55" Importe="86.65" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="86.65">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="541.55" Importe="86.65" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" FechaTimbrado="2025-10-16T09:01:16" NoCertificadoSAT="00001000000707126185" RfcProvCertif="EFA100217SU5" SelloCFD="AItWvL6OvL7lKV/DKNn8tlKTxlGHct6K8GY4B0xiFNciDuCRwgw5FYbwbGuGPxMALNHn52EeFNvtkUgcuw/8wtAyxf6D88dH6fXCdXGPvaLWwNLA5H21zTJ9S5qJGFmQ7uoNn4sjhHJrtWPL14D0lsSqMR6iMhABIyq0Jn87+5ewmbIF9pQr/TwqzIvNKDkjTXKJPzBE1NbAAvEtPHHWkamB2yQWUAMRg/VariJzJb2tNouEItN8O3+1Ql2inz8UNXPwQXXxv4zqltOoMg53gKaM5AVVyGb4a7gtcziNdAFE8SCMGnjddcjO4xrLZoenqolFVOEj7SjPQWPhd8yGKg==" SelloSAT="AyZ9zXHrH48astH2E0AUL4mAilvAE0oCVqlnlAcSZJ55SI9ZNw3E1KWWC7fhMOzNtMG0Ne2uQffZRVOAKd1mzmL16S0hnVluPJJga5ozZzpxNfwRjqsJ5T3tJUVWGgUUn77YN0W1LzVf+QnD5plurFy2NBgOUDmccMsD95KyE7OKRdk88X2jRV9gP0thJgLd/gTURHrczpx1fCwizLkZ7RnwzQrDZF/rlE27dYa61tKkApZA9ASSG2yQViqj8jFewrcVmKpiXQIojV1DxoxMiDFNzCqxWTGdIb3L7d7sM+YJLUq76Rf2S1iYngmYKmhvFywoMAbu9kmWF4JJMgUVWg==" UUID="B84BE092-A943-4B4F-AD6E-DC0020CD32A8" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd"/>
+    </cfdi:Complemento>
+    <cfdi:Addenda xmlns:posadas="http://www.posadas.com/MFE" xsi:schemaLocation="http://www.posadas.com/MFE https://posadas.factocloud.com.mx/addendaposadasvl2.xsd">
+        <posadas:RequestForPayment>
+            <posadas:Hoteleria agencia="MAY2290" cajero="MEG" compania="PRICE RES" contracCode="HBP1PP" cupon="133985054-1" extension="  1" fechaLlegada="2025/10/15" fechaSalida="2025/10/16" folio="561456" habitacion="323" huesped="CERVANTES VAZQUEZ, MONICA" importeaPagar="691.00" numeroFormato="00" numeroReferencia="SFIXAL626742" propina="62.80" reservacion="I  614777     1" voucher="133985054-1"/>
+        </posadas:RequestForPayment>
+    </cfdi:Addenda>
+</cfdi:Comprobante>
+

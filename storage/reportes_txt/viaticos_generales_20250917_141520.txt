@@ -1,0 +1,10 @@
+SOL-VG20250825-0001. | carlos.cruz@ldrsolutions.com.mx | Negociaciones o visitas con proveedores | 2970.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250826-0001. | carlos.cruz@ldrsolutions.com.mx | Revisión técnica en sitio | 1770.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250829-0001. | jorge.sanchez@ldrsolutions.com.mx | Visita a clientes corporativos | 3700.00 | SIN ASIGNAR | 012 180 02618758905 1
+SOL-VG20250901-0001. | alejandro.hernandez@ldrsolutions.com.mx | Visita a clientes corporativos | 2820.00 | SIN ASIGNAR | 012 420 01536166485 8
+SOL-VG20250902-0001. | alexandra.gomez@ldrsolutions.com.mx | Trámites administrativos o legales fuera de la ciudad | 2635.00 | BBVA BANCOMER | 012 180 02712267055 5
+SOL-VG20250903-0001. | carlos.cruz@ldrsolutions.com.mx | Revisión técnica en sitio | 5970.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250909-0001. | carlos.cruz@ldrsolutions.com.mx | Atención a garantía fuera de sede | 4955.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250910-0001. | carlos.cruz@ldrsolutions.com.mx | Participación en ferias o exposiciones automotrices | 4470.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250915-0001. | carlos.cruz@ldrsolutions.com.mx | Supervisión de sucursales o talleres | 4470.00 | AZTECA | 127 180 00158951395 5
+SOL-VG20250915-0003. | javier.rodriguez@ldrsolutions.com.mx | Participación en ferias o exposiciones automotrices | 5080.00 | BBVA BANCOMER | 012 650 00468221308 6

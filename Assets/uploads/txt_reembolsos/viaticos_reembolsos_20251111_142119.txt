@@ -1,0 +1,20 @@
+SOL-R20250929-0001. | MERARI LIÑAN | Capacitación | Pendiente | 223.00 | BBVA BANCOMER | 012 180 01563109973 6
+SOL-R20251001-0001. | ALFREDO ROSAS | Revisión técnica en sitio | Pendiente | 1003.00 | BANAMEX | 002 180 04826211933 4
+SOL-R20251002-0001. | JOSE ARRANGOIZ | Supervisión de sucursales o talleres | Pendiente | 1787.00 | BANAMEX | 002 180 90505380168 0
+SOL-R20251007-0001. | JORGE HEREDIA | Revisión técnica en sitio | Pendiente | 116.00 | AZTECA | 127 180 01307379828 1
+SOL-R20251015-0001. | FAUSTO URIBE | Capacitación | Pendiente | 5773.08 | BANORTE | 072 650 00261530759 0
+SOL-R20251016-0001. | NORA SEGURA | Trámites administrativos o legales fuera de la ciudad | Pendiente | 511.54 | BBVA BANCOMER | 012 180 02840416797 6
+SOL-R20251016-0002. | KARLA CASTILLO | Trámites administrativos o legales fuera de la ciudad | Pendiente | 491.70 | BBVA BANCOMER | 012 180 01585180600 0
+SOL-R20251016-0003. | JAVIER RODRIGUEZ | Revisión técnica en sitio | Pendiente | 4340.00 | BBVA BANCOMER | 012 650 00468221308 6
+SOL-R20251016-0004. | JAVIER RODRIGUEZ | Supervisión de sucursales o talleres | Pendiente | 2040.00 | BBVA BANCOMER | 012 650 00468221308 6
+SOL-R20251020-0002. | JAVIER RODRIGUEZ | Negociaciones o visitas con proveedores | Pendiente | 812.00 | BBVA BANCOMER | 012 650 00468221308 6
+SOL-R20251023-0001. | JORGE HEREDIA | Entrega de vehículos a cliente | Pendiente | 527.00 | AZTECA | 127 180 01307379828 1
+SOL-R20251027-0001. | JUAN GARCIA | Supervisión de sucursales o talleres | Pendiente | 3752.00 | BANAMEX | 002 650 90224384385 5
+SOL-R20251029-0001. | ANDREE ROBLES | Capacitación | Pendiente | 1184.00 | BBVA BANCOMER | 012 180 01572489044 4
+SOL-R20251104-0002. | JOSE ARMENTA | Negociaciones o visitas con proveedores | Pendiente | 5794.00 | BANORTE | 072 320 01094113526 6
+SOL-R20251105-0001. | JUAN GARCIA | Supervisión de sucursales o talleres | Pendiente | 1884.00 | BANAMEX | 002 650 90224384385 5
+SOL-R20251107-0002. | JOSE ARRANGOIZ | Supervisión de sucursales o talleres | Pendiente | 1193.00 | BANAMEX | 002 180 90505380168 0
+SOL-R20251107-0004. | DANIEL ALCANTARA | Otros | Pendiente | 566.00 | BBVA BANCOMER | 012 180 00170179396 3
+SOL-R20251110-0001. | DANIEL JUAREZ | Trámites administrativos o legales fuera de la ciudad | Pendiente | 480.00 | BANORTE | 072 180 01309336131 6
+SOL-R20251110-0003. | DANIELA GARCIA | Entrega de vehículos a cliente | Pendiente | 161.33 | BBVA BANCOMER | 012 180 01541858383 4
+SOL-R20251110-0004. | JOSE MARURE | Revisión técnica en sitio | Pendiente | 1661.87 | BBVA BANCOMER | 012 180 01414437675 6

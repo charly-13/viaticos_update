@@ -1,0 +1,20 @@
+SOL-R20250929-0001. | MERARI LIÑAN | Capacitación |  | 223.00 |  | 
+SOL-R20251001-0001. | ALFREDO ROSAS | Revisión técnica en sitio |  | 1003.00 |  | 
+SOL-R20251002-0001. | JOSE ARRANGOIZ | Supervisión de sucursales o talleres |  | 1787.00 |  | 
+SOL-R20251007-0001. | JORGE HEREDIA | Revisión técnica en sitio |  | 116.00 |  | 
+SOL-R20251015-0001. | FAUSTO URIBE | Capacitación |  | 5773.08 |  | 
+SOL-R20251016-0001. | NORA SEGURA | Trámites administrativos o legales fuera de la ciudad |  | 511.54 |  | 
+SOL-R20251016-0002. | KARLA CASTILLO | Trámites administrativos o legales fuera de la ciudad |  | 491.70 |  | 
+SOL-R20251016-0003. | JAVIER RODRIGUEZ | Revisión técnica en sitio |  | 4340.00 |  | 
+SOL-R20251016-0004. | JAVIER RODRIGUEZ | Supervisión de sucursales o talleres |  | 2040.00 |  | 
+SOL-R20251020-0002. | JAVIER RODRIGUEZ | Negociaciones o visitas con proveedores |  | 812.00 |  | 
+SOL-R20251023-0001. | JORGE HEREDIA | Entrega de vehículos a cliente |  | 527.00 |  | 
+SOL-R20251027-0001. | JUAN GARCIA | Supervisión de sucursales o talleres |  | 3752.00 |  | 
+SOL-R20251029-0001. | ANDREE ROBLES | Capacitación |  | 1184.00 |  | 
+SOL-R20251104-0002. | JOSE ARMENTA | Negociaciones o visitas con proveedores |  | 5794.00 |  | 
+SOL-R20251105-0001. | JUAN GARCIA | Supervisión de sucursales o talleres |  | 1884.00 |  | 
+SOL-R20251107-0002. | JOSE ARRANGOIZ | Supervisión de sucursales o talleres |  | 1193.00 |  | 
+SOL-R20251107-0004. | DANIEL ALCANTARA | Otros |  | 566.00 |  | 
+SOL-R20251110-0001. | DANIEL JUAREZ | Trámites administrativos o legales fuera de la ciudad |  | 480.00 |  | 
+SOL-R20251110-0003. | DANIELA GARCIA | Entrega de vehículos a cliente |  | 161.33 |  | 
+SOL-R20251110-0004. | JOSE MARURE | Revisión técnica en sitio |  | 1661.87 |  | 

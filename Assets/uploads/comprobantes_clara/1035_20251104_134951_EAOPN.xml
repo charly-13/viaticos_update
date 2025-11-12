@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="IZJ" Folio="52164" FormaPago="04" Moneda="MXN" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="54714" Fecha="2025-11-04T13:00:29" SubTotal="1364.66" Descuento="0" Total="1583" xmlns:cfdi="http://www.sat.gob.mx/cfd/4" NoCertificado="00001000000718350268" Certificado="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" Sello="YtGyqA/MrsvpaILERpABozoJq4JzkKuVhC0Drhw21aXC87WcEf5bxu+QFmf+VXiRtxb/8KfC0hT4qfvEpKo8Uke2QCgYBpkqLZGqVCVqiV7mIWq7Ndgyd+/93Wr1Of2ifwi7oGI3sURjJeN5tftOrhaqh0gkrstP1lpnXgDdlfJTyeVgJLEJO8elWahwYIORkK7XlE5iB2o/W4p1vLEU5grtzP9UKZ0sdNrs63+5X26kbdf58PQrIRYe3QhbJNuhxAGOe4xhlPnji92Rm3XfsLSAHV1ORuQbzOV1tsEoKQ0m9WsFOLOfnnAYYXasWdbx0BeodvAN3D+mPE1X3Pfr7w==">
+  <cfdi:Emisor Rfc="SME051013BQ2" Nombre="TIENDAS FIX" RegimenFiscal="601" />
+  <cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" DomicilioFiscalReceptor="47472" RegimenFiscalReceptor="601" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="46181500" NoIdentificacion="10847" ClaveUnidad="H87" Unidad="PAA" Descripcion="GU-635 Guantes para mecánico, alta sensibilidad, Truper" ObjetoImp="02" Cantidad="1" ValorUnitario="202.59" Importe="202.59" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="202.59" TasaOCuota="0.160000" Importe="32.41" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="27112841" NoIdentificacion="12744" ClaveUnidad="H87" Unidad="PZA" Descripcion="BAV-3/16-B Broca HSS 3/16&quot; Trugold para metal en blíster, Expert" ObjetoImp="02" Cantidad="3" ValorUnitario="25" Importe="75" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="75" TasaOCuota="0.160000" Importe="12" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="27112841" NoIdentificacion="12746" ClaveUnidad="H87" Unidad="PZA" Descripcion="BAV-1/4-B Broca HSS 1/4&quot; Trugold para metal en blíster, Expert" ObjetoImp="02" Cantidad="2" ValorUnitario="42.24" Importe="84.48" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="84.48" TasaOCuota="0.160000" Importe="13.52" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="27112700" NoIdentificacion="12793" ClaveUnidad="H87" Unidad="PZA" Descripcion="ROTI-12AC Rotomartillo compacto inalámbrico 3/8&quot; 12 V, profesional" ObjetoImp="02" Cantidad="1" ValorUnitario="900.86" Importe="900.86" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="900.86" TasaOCuota="0.160000" Importe="144.14" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="46181811" NoIdentificacion="14253" ClaveUnidad="H87" Unidad="PZA" Descripcion="LEN-SN Lentes de seguridad grises, Truper Safe" ObjetoImp="02" Cantidad="1" ValorUnitario="28.45" Importe="28.45" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="28.45" TasaOCuota="0.160000" Importe="4.55" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="46181505" NoIdentificacion="22235" ClaveUnidad="H87" Unidad="PAA" Descripcion="ROD-P Rodilleras de espuma, Pretul" ObjetoImp="02" Cantidad="1" ValorUnitario="73.28" Importe="73.28" Descuento="0">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="73.28" TasaOCuota="0.160000" Importe="11.72" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="218.34">
+    <cfdi:Traslados>
+      <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" Base="1364.66" TasaOCuota="0.160000" Importe="218.34" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="67518AB2-710A-47E4-868A-6DFC680A8A7D" FechaTimbrado="2025-11-04T13:01:33" RfcProvCertif="SST060807KU0" SelloCFD="YtGyqA/MrsvpaILERpABozoJq4JzkKuVhC0Drhw21aXC87WcEf5bxu+QFmf+VXiRtxb/8KfC0hT4qfvEpKo8Uke2QCgYBpkqLZGqVCVqiV7mIWq7Ndgyd+/93Wr1Of2ifwi7oGI3sURjJeN5tftOrhaqh0gkrstP1lpnXgDdlfJTyeVgJLEJO8elWahwYIORkK7XlE5iB2o/W4p1vLEU5grtzP9UKZ0sdNrs63+5X26kbdf58PQrIRYe3QhbJNuhxAGOe4xhlPnji92Rm3XfsLSAHV1ORuQbzOV1tsEoKQ0m9WsFOLOfnnAYYXasWdbx0BeodvAN3D+mPE1X3Pfr7w==" NoCertificadoSAT="00001000000711914678" SelloSAT="BSuP3sRFunS+K/1mc0hY8s49pEAwLtuyLtTaIaL3pnnnYFGfBd73jkt5gJmL6ZIrJV3y1KHAy4GStngAS0AsUHIGwNhZ5UgzMSqDKi98Ir6CImmFCa8a+om5F9MZ7BF5tDfDkn4IHoo7ylPHaaY3Ehz1fTT+V8VdYxhyH5nl/jYIETns+sOkHBT6WKOHS2NYd/eFdEwH+StOy77ju1rRQjstkInBZx1/5NJNPx/+dHNQpLMx2MLW5jl4vvaGVDTttdg/a+DY/vNT9HCfXOvEKbsUoDMPKNwcTMbBWHX+Qrk4wx+Yq0mvGNZb2X2oP4KuxfaPIryEitkQsiv5q36Yfw==" />
+  </cfdi:Complemento>
+</cfdi:Comprobante>

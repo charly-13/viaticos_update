@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="MIIF+TCCA+GgAwIBAgIUMDAwMDEwMDAwMDA3MDU0NzcxMTMwDQYJKoZIhvcNAQELBQAwggGVMTUwMwYDVQQDDCxBQyBERUwgU0VSVklDSU8gREUgQURNSU5JU1RSQUNJT04gVFJJQlVUQVJJQTEuMCwGA1UECgwlU0VSVklDSU8gREUgQURNSU5JU1RSQUNJT04gVFJJQlVUQVJJQTEaMBgGA1UECwwRU0FULUlFUyBBdXRob3JpdHkxMjAwBgkqhkiG9w0BCQEWI3NlcnZpY2lvc2FsY29udHJpYnV5ZW50ZUBzYXQuZ29iLm14MSYwJAYDVQQJDB1Bdi4gSGlkYWxnbyA3NywgQ29sLiBHdWVycmVybzEOMAwGA1UEEQwFMDYzMDAxCzAJBgNVBAYTAk1YMQ0wCwYDVQQIDARDRE1YMRMwEQYDVQQHDApDVUFVSFRFTU9DMRUwEwYDVQQtEwxTQVQ5NzA3MDFOTjMxXDBaBgkqhkiG9w0BCQITTXJlc3BvbnNhYmxlOiBBRE1JTklTVFJBQ0lPTiBDRU5UUkFMIERFIFNFUlZJQ0lPUyBUUklCVVRBUklPUyBBTCBDT05UUklCVVlFTlRFMB4XDTI0MDIyOTIzNTcwMloXDTI4MDIyOTIzNTcwMlowgbYxHDAaBgNVBAMTE0hPVEVMIEVYUE8gU0EgREUgQ1YxHDAaBgNVBCkTE0hPVEVMIEVYUE8gU0EgREUgQ1YxHDAaBgNVBAoTE0hPVEVMIEVYUE8gU0EgREUgQ1YxJTAjBgNVBC0THEhFWDA3MTAyMzVQMCAvIE1VQU44MDA5MjhWRTgxHjAcBgNVBAUTFSAvIE1VQU44MDA5MjhITUNDR1MwNjETMBEGA1UECxMKSE9URUwgRVhQTzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAIh3XrvhlNzmbmgq/AEfpfpHvaueDW/giFbB3yU9C6HOUBvABjIYnEiOtI4krM6Tw2u+y/J7MnUSDvN2MbF6XrfTaoc+sfxbCk5GB8MY0RKKXeu2UuTNEUXNZ/i7CNUqjyh47C0sTy2m7aHPm8nJMONBqKAMt2tiAFGc/U1/2DSlOzVlU+ufmUGIh1haISO4Hf8tMzFraFGXgb+fh2SiEQCH5mgaNMNgxK+cTJPfyK5gOzxoF+iPQu3GsWEzkbhDfBdyX8rbD//1/EUlwxIfnhjc3MwngZbTESHxJcxhj66DSMzxO98vU7bb+0vfRPq/RzX62QjEUcmw10BdfoOE8SECAwEAAaMdMBswDAYDVR0TAQH/BAIwADALBgNVHQ8EBAMCBsAwDQYJKoZIhvcNAQELBQADggIBAFLhS4bfdFGvzz2l/p5ygqV6mWId9G6v/aJeMxBi0bqb0EVUjfvBPKmd1WK0md7otYKX5JPG3pm0xjsyKhQbHsjrirPy2QyRMtllzGXq/xfOm5NHjMiviZXcSu0OV6i2L91PA14/l0tX1vvKLqQwZgXNv7vVUi/ufBOcEaWDYfr3bwvlF7axC9jPjgaGuBmJL+PYCLyH+TTMWhAtN3CgdBeBCwnCeDA1QeHNBKf+eop/qLB3uX1cKvOK0r/TsSqmg+LDGVn0Tug5YMJ91ioQAQx7vEXh2LlQDZlCX5CtpzkKk5uTqb3PRktp8tcjGzWVfOpmiaNq6OWPjkoudzdX+V9D9/03Qs6LxxjyYefNZ5/fLk/UYJkySXNRs4jar7TpZu34voLXh35y6c4KnJVu6SmyALpNg+aMTXJ8LQRnGKpDCDP1xDCSp0TPX8MREmywo3nuyRvbBMOaH8m6Coay4EyNUQIOHobjVouXqhOmN0Txxsc5FJwVDTGGR+4bkk6L7TuxJsJLM3ltctm3qCi68zC+T2iRayQa4FtHpFnfveh6C4v6YBYMadB034tPfPDwNgYw4K5p6vVIZ1qDDkz+inVRIUq37OU4oe9X+Xjjc1mE4sQjhtrAg2XgGM3Iyp1KsQj785fMJmujNfcohPa+Jhpd7RcHjDVZwQFhosyn25uV" Exportacion="01" Fecha="2025-11-11T11:20:51" Folio="33624" FormaPago="04" LugarExpedicion="44530" MetodoPago="PUE" Moneda="MXN" NoCertificado="00001000000705477113" Sello="hzdSGEpBT6anfBuQkDMQ+BelIXYzWPPNtlkeYTbCL5N830eVnAvv06LHmzLDNFIs2NAlXIVyRV26S1HShndtWnJVEfmqsghTxh6Vag6duooJnykSU1sIQsDDwGp878/HX1mKrf1SY2FnkJ/ONKop72LAqikR91dqJPKB3kVmafz5odlA7sTNb4WI8sgChhhwUYuZI4dmkemiilk2jLwrDoI8GYTzssahbmDsO6r1whX4j6Ulkkuha5murRw7zOhTqs/3P6bIlbFVvvANaLsYE8JXuPQcAoAgawSkk9YBegZO5ieQ8JtDaOa47vwL8y8IU3SQuRPdMjsyRkPA+e/5ig==" Serie="FGV" SubTotal="412.07" TipoDeComprobante="I" Total="478.00" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd ">
+    <cfdi:Emisor Nombre="HOTEL EXPO" RegimenFiscal="601" Rfc="HEX0710235P0"/>
+    <cfdi:Receptor DomicilioFiscalReceptor="47472" Nombre="LDR SOLUTIONS" RegimenFiscalReceptor="601" Rfc="LSO171005E72" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto Cantidad="1.0" ClaveProdServ="90101501" ClaveUnidad="H87" Descripcion="Hamburguesa Angus" Importe="257.76" ObjetoImp="02" Unidad="Pieza" ValorUnitario="257.76">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="257.76" Importe="41.24" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="1.0" ClaveProdServ="90101501" ClaveUnidad="H87" Descripcion="Herradura Blanco SINGLE" Importe="154.31" ObjetoImp="02" Unidad="Pieza" ValorUnitario="154.31">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="154.31" Importe="24.69" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="65.93">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="412.07" Importe="65.93" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" FechaTimbrado="2025-11-11T11:20:53" NoCertificadoSAT="00001000000719545303" RfcProvCertif="LSO1306189R5" SelloCFD="hzdSGEpBT6anfBuQkDMQ+BelIXYzWPPNtlkeYTbCL5N830eVnAvv06LHmzLDNFIs2NAlXIVyRV26S1HShndtWnJVEfmqsghTxh6Vag6duooJnykSU1sIQsDDwGp878/HX1mKrf1SY2FnkJ/ONKop72LAqikR91dqJPKB3kVmafz5odlA7sTNb4WI8sgChhhwUYuZI4dmkemiilk2jLwrDoI8GYTzssahbmDsO6r1whX4j6Ulkkuha5murRw7zOhTqs/3P6bIlbFVvvANaLsYE8JXuPQcAoAgawSkk9YBegZO5ieQ8JtDaOa47vwL8y8IU3SQuRPdMjsyRkPA+e/5ig==" SelloSAT="l4PUh0tdPAvbF5p11jwz0HFqtas2x16G6Nw9v8E7u27jzwUNsT7o4Pk5L90HUJFEJVi8KJ97GRA0asD/tYTdHPh4XzGSPWEfzy1I61GTNt+gkyulH3ZYaSMbjPvZG4VmQb5919Dbn+9tTVZ+9Sobz4GUxWzYfECEIzPm8fXwnX7DCRFIoE/MyoKhgwc7UUCT/pjq+QMBLHhoEOJNSFhfqxsq2VAjmdkPIjRZqnzOezzVWopc8FLHeGgkcqfpt7qDUrLbTNaPilQPUOwL5aq0w1035iU/c5oIr6VhhEIUXZyQgDTFlgRhgbuKE0yt3pQoChzkR8uAH9/msLW813rAuA==" UUID="669ef661-57ee-4080-bec4-741c5a168a73" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd"/>
+    </cfdi:Complemento>
+    <cfdi:Addenda>
+        <addendaFacto:addendaFacto xmlns:addendaFacto="http://www.facto.addendaFacto.net/addendaFacto33" xsi:schemaLocation="http://www.facto.addendaFacto.net/addendaFacto33 http://www.next-technologies.com.mx/AddendaFacto.xsd">
+              
+            <addendaFacto:cargoNoFacturable>
+                    
+                <addendaFacto:cargoNoFacturable cargo="Prop Monto Ab" importe="47.8"/>
+                  
+            </addendaFacto:cargoNoFacturable>
+              
+            <addendaFacto:alimentos>
+                    
+                <addendaFacto:cheque>38470</addendaFacto:cheque>
+                    
+                <addendaFacto:fechaCheque>2025-11-10</addendaFacto:fechaCheque>
+                    
+                <addendaFacto:identificadorTicket>43308470211951</addendaFacto:identificadorTicket>
+                  
+            </addendaFacto:alimentos>
+              
+            <addendaFacto:granTotal>525.8</addendaFacto:granTotal>
+            
+        </addendaFacto:addendaFacto>
+    </cfdi:Addenda>
+</cfdi:Comprobante>

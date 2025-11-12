@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="10VHT" Folio="3328891251017233016469" Fecha="2025-10-17T16:30:16" Exportacion="01" Sello="O8skTb9GuVRVbNrFqHvik7ZBmVFR7x7Q/yRnzjTIHgohORnYqtvOSxFvCkxOVkalWIeTZd4RK5d49nvcOAgGJ/O/TN4sfKOdhwoOujBcwpOAmNmHaA2SN6I7vqJDHfQsAQrtwAjn7uAP6BroZidhcH0uRhXBADYJHXkCUkpH0uoluY2UTXbHVvrQYydx0BEjCrhzROEKtabPll/dR/g14ceMqTTmxVe75493g11MOKT5cb0Paf1veZbf1nhiZQrNxrAMMAZY8XATt3bjSY5Y0ufbqB7q9O/zTZG3kBDL57kg71bN+TAy7xg9SaDHNLV9esuXGifHfEOJWMAda2Z12A==" FormaPago="04" NoCertificado="00001000000713776116" Certificado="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" SubTotal="201.26" Moneda="MXN" Total="206.00" TipoDeComprobante="I" MetodoPago="PUE" LugarExpedicion="68274">
+<cfdi:Emisor Nombre="CADENA COMERCIAL OXXO" Rfc="CCO8605231N4" RegimenFiscal="623"/>
+<cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" UsoCFDI="G03" DomicilioFiscalReceptor="47472" RegimenFiscalReceptor="601"/>
+<cfdi:Conceptos>
+<cfdi:Concepto ClaveProdServ="50192100" NoIdentificacion="7501011133884" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="SABRITAS SAL 160GR" ValorUnitario="59.259259" Importe="59.259259" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="59.26" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="4.74"/>
+<cfdi:Traslado Base="64.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50131701" NoIdentificacion="7501020561159" Cantidad="2.00" ClaveUnidad="EA" Unidad="EA" Descripcion="YOG LALA BEB FRESA 220 GR" ValorUnitario="15.00" Importe="30.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="30.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50192500" NoIdentificacion="7501147562664" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="SANDWICH KIRLUNCH BLANCO JAMON Y 2 QUESOS 165G" ValorUnitario="56.00" Importe="56.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="56.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50192701" NoIdentificacion="7501147562688" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="SANDWICH KIRLUNCH TRIPLE INTEGRAL PEPPERONI 188G" ValorUnitario="56.00" Importe="56.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="56.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+</cfdi:Conceptos>
+<cfdi:Impuestos TotalImpuestosTrasladados="4.74">
+<cfdi:Traslados>
+<cfdi:Traslado Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Base="59.26" Importe="4.74"/>
+<cfdi:Traslado Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Base="206.00" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+<cfdi:Complemento><tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="b6bb8bf1-4cac-4cb4-a79d-529eb325d68d" FechaTimbrado="2025-10-17T17:30:17" RfcProvCertif="AUR100128NN3" SelloSAT="pOm6dZ+61c9OR8kPyYQGkzGNPJimsrGKkGuJ2OeRHZrVsvATJT3vUYzn+nl4SpWlxH7Jnq7eA36TU/Up9o90zLka1IEJwv/zTubgMavzJZZqf03PNhQ//zu6YQwbggr2/N7+07LwNHIbR94/r+QLXFxIHkQFiyVnztLGBN3an1PSn5XlhA1FttBP7utD9iVKHXkStQYosJtG21pNNcUAtOC9PmWn1Ug9KsvfmSFhbN4FDCVnYfkGSr1sz9RnjWOYRojwy2RYpLCThnnkOK+3g0IJt7YuDo7r0RPJHgjkjj+YuTM1NMjwC4fAiSFSt9XJrEfXrWqV+ZjrWjHMN5V4Fg==" SelloCFD="O8skTb9GuVRVbNrFqHvik7ZBmVFR7x7Q/yRnzjTIHgohORnYqtvOSxFvCkxOVkalWIeTZd4RK5d49nvcOAgGJ/O/TN4sfKOdhwoOujBcwpOAmNmHaA2SN6I7vqJDHfQsAQrtwAjn7uAP6BroZidhcH0uRhXBADYJHXkCUkpH0uoluY2UTXbHVvrQYydx0BEjCrhzROEKtabPll/dR/g14ceMqTTmxVe75493g11MOKT5cb0Paf1veZbf1nhiZQrNxrAMMAZY8XATt3bjSY5Y0ufbqB7q9O/zTZG3kBDL57kg71bN+TAy7xg9SaDHNLV9esuXGifHfEOJWMAda2Z12A==" NoCertificadoSAT="00001000000710611637" /></cfdi:Complemento><cfdi:Addenda>
+<ns:Oxxo xmlns:ns="https://www.oxxo.com/ns/addenda/oxxo/1" version="1.1">
+<ns:generales tipoDocumento="Factura"/>
+<ns:clavesDescripcion c_MetodoPago="Pago en una sola exhibición" c_RegimenFiscal="General de Ley Personas Morales" c_TipoDeComprobante="Ingreso" c_UsoCFDI="Gastos en general" e_RegimenFiscal="Opcional para Grupos de Sociedades"/>
+<ns:receptor>
+<ns:domicilioFiscalR calle="LOMA DE PRADOS" ciudad="LAGOS DE MORENO" codigoPostal="47472" colonia="HUERTOS FAMILIARES SAN PEDRO" estado="JALISCO" municipio="LAGOS DE MORENO" numero="488" pais="MEX"/>
+</ns:receptor>
+<ns:datosTienda codigoPostal="68274" direccion="Jacarandas 101 Pueblo Nuevo 500O0 OAXACA DE JUAREZ, OAX" nombre="Jacarandas Oax"/>
+<ns:id>PORTAL107936852</ns:id>
+</ns:Oxxo>
+</cfdi:Addenda>
+</cfdi:Comprobante>

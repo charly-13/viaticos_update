@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:implocal="http://www.sat.gob.mx/implocal" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" Exportacion="01" Fecha="2025-11-04T17:09:04" Folio="40057" FormaPago="04" LugarExpedicion="15520" MetodoPago="PUE" Moneda="MXN" NoCertificado="00001000000703619897" Sello="J9Iv8KokzpuxMLLanUR4vf8wCnkApRwRd5zLjO9ynQalRWZXQGDJMIGI4+vVRFvGK96LhIBVS7vcL2toJO5w4XY8aQQflx7CTwJFLX7VVYTHmZGbSXRg1KCLmzX4rfr5vFzoZaWYv7iNytTXHVpc1rbTXB3AcWB8MY6a9BTV96QceINA3GSTESgb03m0QrG4gz+5ZFlv9GHWbMMtqStP/s3aT9iN2HE9sNsCJ0vW+ZmVKb4Q/F4kuoSMFP7WhhOLD8dOb7qxwcQe7Rk7DCv68FPCO65MBKverNLjitYukYgMIiVRuI9q6f3SPgDJ+taiF/zT4YL8v/8trlG+lc7Bww==" Serie="RO33" SubTotal="2466.94" TipoDeComprobante="I" Total="2947.99" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd http://www.sat.gob.mx/implocal http://www.sat.gob.mx/sitio_internet/cfd/implocal/implocal.xsd ">
+    <cfdi:Emisor Nombre="TURISTICA CADIZ" RegimenFiscal="601" Rfc="TCA031217DB0"/>
+    <cfdi:Receptor DomicilioFiscalReceptor="47472" Nombre="LDR SOLUTIONS" RegimenFiscalReceptor="601" Rfc="LSO171005E72" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto Cantidad="1.0" ClaveProdServ="90111501" ClaveUnidad="ROM" Descripcion="Hospedaje" Importe="2466.94" ObjetoImp="02" ValorUnitario="2466.94">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="2466.94" Importe="394.71" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="394.71">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="2466.94" Importe="394.71" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento>
+        <implocal:ImpuestosLocales TotaldeRetenciones="0.00" TotaldeTraslados="86.34" version="1.0">
+            <implocal:TrasladosLocales ImpLocTrasladado="ISH" Importe="86.34" TasadeTraslado="3.50"/>
+        </implocal:ImpuestosLocales>
+        <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" FechaTimbrado="2025-11-04T17:09:05" NoCertificadoSAT="00001000000509846663" RfcProvCertif="LSO1306189R5" SelloCFD="J9Iv8KokzpuxMLLanUR4vf8wCnkApRwRd5zLjO9ynQalRWZXQGDJMIGI4+vVRFvGK96LhIBVS7vcL2toJO5w4XY8aQQflx7CTwJFLX7VVYTHmZGbSXRg1KCLmzX4rfr5vFzoZaWYv7iNytTXHVpc1rbTXB3AcWB8MY6a9BTV96QceINA3GSTESgb03m0QrG4gz+5ZFlv9GHWbMMtqStP/s3aT9iN2HE9sNsCJ0vW+ZmVKb4Q/F4kuoSMFP7WhhOLD8dOb7qxwcQe7Rk7DCv68FPCO65MBKverNLjitYukYgMIiVRuI9q6f3SPgDJ+taiF/zT4YL8v/8trlG+lc7Bww==" SelloSAT="ojimBTGBYrP5ZPz3qB4fAvy5ERQmpVyiDJXKq42TliLyvUcl97lM9ugZYimjAKlBilC7saBM6YXFwobbDNR8A2iVZCBnJKkmOzjR4wZw7Ak0EXuLiU/PhRZvQBDjPx4e6lyRi4WtdrR53mVaCnQrd9Z3S27swXPONyMNBceeqeZAB2KjggZI9laQlDAeHfZ7gGJxY8uVQLGfITBDuKn42dizuPyQ3GNUuS1B0jY0c1uZY7FVp746sMFjRsP6WDEq4KO11iVAkMP6JGgU3uwoFaZujjf/ONBE86RwKsrEyyjsWvQLAr9QUG3BUBN0N+64OugUnV/OCLoonTWE4F9Fxw==" UUID="d9e193b1-877f-48bc-ac20-64f37b819055" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd"/>
+    </cfdi:Complemento>
+    <cfdi:Addenda>
+        <addendaFacto:addendaFacto xmlns:addendaFacto="http://www.facto.addendaFacto.net/addendaFacto33" xsi:schemaLocation="http://www.facto.addendaFacto.net/addendaFacto33 http://www.next-technologies.com.mx/AddendaFacto.xsd">
+              
+            <addendaFacto:notas>Sergio Chavarria Guerrero&#13;
+Del 10-11 Noviembre 2025</addendaFacto:notas>
+              
+            <addendaFacto:granTotal>2947.99</addendaFacto:granTotal>
+            
+        </addendaFacto:addendaFacto>
+    </cfdi:Addenda>
+</cfdi:Comprobante>

@@ -1,0 +1,47 @@
+[33mcommit db25ece7e5e1b6c6196ac05503bcd4793415d399[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Mon Jun 23 17:58:06 2025 -0600
+
+    Se avanzo en la parte de penbdientes y solicitudes terminadas
+
+[33mcommit 0128dd7601e34d2f2f98585e209529a3afe93a0a[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Fri Jun 20 16:04:12 2025 -0600
+
+    Se avanzo en la vista de solicitudes por roles, gerentes, directores gerente general
+
+[33mcommit 48c36a5559aa8daf4b4f5f2b6831bac793a60901[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Thu Jun 19 18:10:10 2025 -0600
+
+    Se trabajo en la vista por jefes directos para ver las solicitudes pendientes
+
+[33mcommit 595386c17e38f590bc071be21ecf0e7d0817383a[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Wed Jun 18 14:18:10 2025 -0600
+
+    Se termino el front de documentos por solicitud
+
+[33mcommit 6a54e94903c5341c28d2d5c702df6307fa420506[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Tue Jun 17 20:29:25 2025 -0600
+
+    Avance en módulo de comprobantes back
+
+[33mcommit a063b0148e1b90921b42cca9a1b4c3ab6a70eca4[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Mon Jun 16 17:49:23 2025 -0600
+
+    Avance en módulo de comprobantes de pago
+
+[33mcommit c7976e4d74cda0b9d2aac3446fc5bb71321c48d0[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Sat Jun 14 11:01:11 2025 -0600
+
+    Actualización de archivos
+
+[33mcommit 6754398704b30d236eb99f7c873c118397f8eb39[m
+Author: charly-13 <carloscc_1997@outlook.com>
+Date:   Sat Jun 14 10:46:51 2025 -0600
+
+    Primer commit del proyecto

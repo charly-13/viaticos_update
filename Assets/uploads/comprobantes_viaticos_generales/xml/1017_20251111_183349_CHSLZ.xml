@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="10GUD" Folio="916842251029195943418" Fecha="2025-10-29T12:59:43" Exportacion="01" Sello="k9x9C0vvTtLkQ0LYyrH44tjSWwjJlhc0rJO9kLvIvFe6QZZV1qeKUlZSoYFhDphWzAwGC54queLFhRI2o9SDPviXbFz8qTGHAlYkeJNiDo0z9ch9EdCJu7I+E+VBMUwEmH3dVvBR3SIQ2q9JxrZD3Ml0YOqUhvgmUT8bW6kGoBy1fZfIW5Im0Oe+8jm6hTRo+C2lUcjLzTn+Y5/xMndznA9/btvsg0RV03qSyCdHSng5vNOrqP/HUG1bEAuKojU9FxksEJ9xH7DdIUJuc6jY8LgTLQoYI1QkDUJJzr1x5gQ/EBxRVCFWIqgXlg4yD+ET/1WWF4Cd9LK046janQ3+iA==" FormaPago="28" NoCertificado="00001000000713776116" Certificado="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" SubTotal="787.50" Moneda="MXN" Total="815.99" TipoDeComprobante="I" MetodoPago="PUE" LugarExpedicion="45640">
+<cfdi:Emisor Nombre="CADENA COMERCIAL OXXO" Rfc="CCO8605231N4" RegimenFiscal="623"/>
+<cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" UsoCFDI="G03" DomicilioFiscalReceptor="47472" RegimenFiscalReceptor="601"/>
+<cfdi:Conceptos>
+<cfdi:Concepto ClaveProdServ="50202309" NoIdentificacion="650240032295" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="SUEROX MORA AZUL CON HIERBABUENA 630ML" ValorUnitario="29.741379" Importe="29.741379" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="29.74" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="4.76"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181905" NoIdentificacion="7500810011126" Cantidad="2.00" ClaveUnidad="EA" Unidad="EA" Descripcion="PRINCIPE CHOCOLATE 12P 126G" ValorUnitario="17.12963" Importe="34.259259" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="37.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="34.26" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="2.74"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7501000142453" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="PAN DULCE CONCHAS TIA ROSA 120 GR BOLSA VAINILLA Y CHOCOLATE" ValorUnitario="34.722222" Importe="34.722222" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="37.50" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="34.72" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="2.78"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7501000142705" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="PAN DULCE CUERNITOS TIA ROSA 100 GR BOLSA" ValorUnitario="28.703704" Importe="28.703704" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="31.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="28.70" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="2.30"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7501000153107" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="PASTELITO GANSITO MARINELA 50 GR BOLSA CHOCOLATE" ValorUnitario="18.518519" Importe="18.518519" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="20.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="18.52" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="1.48"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202304" NoIdentificacion="7501013102789" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="JUMEX 960ML MANGO" ValorUnitario="31.00" Importe="31.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="31.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7501030409854" Cantidad="2.00" ClaveUnidad="EA" Unidad="EA" Descripcion="DUO NITO 124GRS BIMBO" ValorUnitario="39.814815" Importe="79.629630" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="86.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="79.63" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="6.37"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7501030475743" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="PINGUINOS 3 PACK 120G" ValorUnitario="39.814815" Importe="39.814815" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="43.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="39.81" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="3.18"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202301" NoIdentificacion="7501055304721" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="AGUA PURIFICADA CIEL 1.5 LT BOTE" ValorUnitario="23.50" Importe="23.500000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="23.50" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202311" NoIdentificacion="7501055333950" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="DEL VALLE PULPY MANGO 400ML" ValorUnitario="19.00" Importe="19.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="19.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202301" NoIdentificacion="7501086801046" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="AGUA PURIFICADA ELECTROPURA 1 LT BOTE" ValorUnitario="18.00" Importe="18.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="18.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202309" NoIdentificacion="7501125149221" Cantidad="2.00" ClaveUnidad="EA" Unidad="EA" Descripcion="ELECTROLIT FRESA KIWI 625ML" ValorUnitario="33.00" Importe="66.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="66.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50202309" NoIdentificacion="7501125174797" Cantidad="3.00" ClaveUnidad="EA" Unidad="EA" Descripcion="ELECTROLIT MORA AZUL 625ML" ValorUnitario="27.00" Importe="81.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="81.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50131700" NoIdentificacion="7503001453187" Cantidad="4.00" ClaveUnidad="EA" Unidad="EA" Descripcion="VAINILLA CAPUCCINO CAFE OLE 281ML BOTELLA" ValorUnitario="32.00" Importe="128.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="128.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50131700" NoIdentificacion="7503001453194" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="CLASICO CAPUCCINO CAFE OLE 281 ML BOTELLA" ValorUnitario="32.00" Importe="32.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="32.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50131700" NoIdentificacion="7503001453200" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="MOKA CAPUCCINO CAFE OLE 281 ML BOTELLA" ValorUnitario="32.00" Importe="32.000000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="32.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181900" NoIdentificacion="7503023561037" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="BOMBA BLANCA 80GR" ValorUnitario="16.666667" Importe="16.666667" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="18.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="16.67" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="1.33"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181905" NoIdentificacion="7503028643417" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="TARTINAS TIA ROSA FRESA 6P 100GR" ValorUnitario="25.925926" Importe="25.925926" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="28.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="25.93" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="2.07"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50131701" NoIdentificacion="7506475116992" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="YOG NESTLE LIC FRESA MORAS 500G" ValorUnitario="30.50" Importe="30.500000" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="30.50" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+<cfdi:Concepto ClaveProdServ="50181905" NoIdentificacion="7622210833662" Cantidad="1.00" ClaveUnidad="EA" Unidad="EA" Descripcion="OREO 10PZ 114G" ValorUnitario="18.518519" Importe="18.518519" ObjetoImp="02">
+<cfdi:Impuestos>
+<cfdi:Traslados>
+<cfdi:Traslado Base="20.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Importe="0.00"/>
+<cfdi:Traslado Base="18.52" Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Importe="1.48"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+</cfdi:Concepto>
+</cfdi:Conceptos>
+<cfdi:Impuestos TotalImpuestosTrasladados="28.49">
+<cfdi:Traslados>
+<cfdi:Traslado Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Base="29.74" Importe="4.76"/>
+<cfdi:Traslado Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.000000" Base="781.50" Importe="0.00"/>
+<cfdi:Traslado Impuesto="003" TipoFactor="Tasa" TasaOCuota="0.080000" Base="296.76" Importe="23.73"/>
+</cfdi:Traslados>
+</cfdi:Impuestos>
+<cfdi:Complemento><tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="de026a78-12a3-415c-ad9a-e7202b9aebd4" FechaTimbrado="2025-10-29T13:59:43" RfcProvCertif="AUR100128NN3" SelloSAT="loCYhJhuDL93dB1qlK26rUqzFGWPVc/EHTvmpt/IEIv5EOI/hKXJQ3uyBTtqWbYPeX0AaEMNgj2WrOHrb2evGgw+mq9u+KIjFDI0DnLyuJtqay0YuuiYrgO5JMLOeBmv+PeLlyAuYR4TJ0kFDrEESiQr0inxphId5q5RiK9LB8lieFcbVJh2YaJQn6pytsZutkIJNpW1gn4R5UuZWYwp61glOlIPnEBRQVMrGXo+PAkSXq67mxFrZGOxzYeQGIgL1LnopAd8gWJiCPA00XAOv7rRH4ZrpVT+jqpWx8t8P20lLn8QazI1jxer3O3rsm8LZI6PBwwG8wVmzu2KMZVctg==" SelloCFD="k9x9C0vvTtLkQ0LYyrH44tjSWwjJlhc0rJO9kLvIvFe6QZZV1qeKUlZSoYFhDphWzAwGC54queLFhRI2o9SDPviXbFz8qTGHAlYkeJNiDo0z9ch9EdCJu7I+E+VBMUwEmH3dVvBR3SIQ2q9JxrZD3Ml0YOqUhvgmUT8bW6kGoBy1fZfIW5Im0Oe+8jm6hTRo+C2lUcjLzTn+Y5/xMndznA9/btvsg0RV03qSyCdHSng5vNOrqP/HUG1bEAuKojU9FxksEJ9xH7DdIUJuc6jY8LgTLQoYI1QkDUJJzr1x5gQ/EBxRVCFWIqgXlg4yD+ET/1WWF4Cd9LK046janQ3+iA==" NoCertificadoSAT="00001000000710611637" /></cfdi:Complemento><cfdi:Addenda>
+<ns:Oxxo xmlns:ns="https://www.oxxo.com/ns/addenda/oxxo/1" version="1.1">
+<ns:generales tipoDocumento="Factura"/>
+<ns:clavesDescripcion c_MetodoPago="Pago en una sola exhibición" c_RegimenFiscal="General de Ley Personas Morales" c_TipoDeComprobante="Ingreso" c_UsoCFDI="Gastos en general" e_RegimenFiscal="Opcional para Grupos de Sociedades"/>
+<ns:receptor>
+<ns:domicilioFiscalR calle="CARRETERA LA ESCONDIDA " ciudad="LAGOS DE MORENO " codigoPostal="47472" colonia="HUERTOS FAMILIARES SAN PEDRO" estado="JALISCO" municipio="LAGOS DE MORENO " numero="488" pais="MEX"/>
+</ns:receptor>
+<ns:datosTienda codigoPostal="45640" direccion="Carretera A San Isidro Mazatep Santa Cruz De Las Flores 50QO TLAJOMULCO DE ZUNIGA, JAL" nombre="San Isidro Mazat.Gdl"/>
+<ns:id>PORTAL108444134</ns:id>
+</ns:Oxxo>
+</cfdi:Addenda>
+</cfdi:Comprobante>

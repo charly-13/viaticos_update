@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:catCFDI="http://www.sat.gob.mx/sitio_internet/cfd/catalogos" xmlns:catPagos="http://www.sat.gob.mx/sitio_internet/cfd/catalogos/Pagos" xmlns:tdCFDI="http://www.sat.gob.mx/sitio_internet/cfd/tipoDatos/tdCFDI" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" CondicionesDePago="Inmediato" Exportacion="01" Fecha="2025-10-02T16:23:24" Folio="231688" FormaPago="04" LugarExpedicion="05109" MetodoPago="PUE" Moneda="MXN" NoCertificado="00001000000715445759" Sello="O6Bk15ebOldee9d51ojWuJ9uubSUVZtXrs5P2I2FoyncEUzy4vUbF52ObGlo+1hVR24A+ZYs8/R96qvfKFPYuR0nhj/4IZ96Vo/S67sf2xmPEzDLgC2o+CmjDNmjZK0ptq4JQJzAoDoVCoBtb6TelUHbhPvUhUs2CnwV6TenEsLaog1m1KXTLk9rZGVgmDNqMXvi5GXMZu7jRR8hueVdAoPUEchRJtr9V+ecohNs4E5ortSspoABI4+4St5yJZl7T9HLk3pxq7aF3r6YSWDarHNu5CMLa27jG5kIYwqZVZosveAFWB9wEMyHw8gQvro9NtOXzsvLB5JAqEaA+tEuEA==" SubTotal="7193.13" TipoCambio="1" TipoDeComprobante="I" Total="8344" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd">
+    <cfdi:Emisor Nombre="BOUTIQUE BOWLING DE MEXICO" RegimenFiscal="601" Rfc="BBM110328PB2"/>
+    <cfdi:Receptor DomicilioFiscalReceptor="47472" Nombre="LDR SOLUTIONS" RegimenFiscalReceptor="601" Rfc="LSO171005E72" UsoCFDI="G03"/>
+    <cfdi:Conceptos>
+        <cfdi:Concepto Cantidad="5" ClaveProdServ="90101500" ClaveUnidad="E48" Descripcion="Pizzas" Importe="1163.84" ObjetoImp="02" ValorUnitario="232.77">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="1163.84" Importe="186.21" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="4" ClaveProdServ="90101500" ClaveUnidad="E48" Descripcion="Pizzas" Importe="1120.69" ObjetoImp="02" ValorUnitario="280.17">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="1120.69" Importe="179.31" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="6" ClaveProdServ="90101500" ClaveUnidad="E48" Descripcion="Entradas" Importe="1081.03" ObjetoImp="02" ValorUnitario="180.17">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="1081.03" Importe="172.96" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="11" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="R Refrescos" Importe="806.03" ObjetoImp="02" ValorUnitario="73.28">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="806.03" Importe="128.96" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="3" ClaveProdServ="90101500" ClaveUnidad="E48" Descripcion="Pizzas" Importe="698.28" ObjetoImp="02" ValorUnitario="232.76">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="698.28" Importe="111.72" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="10" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="JA Jugos y Aguas" Importe="646.55" ObjetoImp="02" ValorUnitario="64.66">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="646.55" Importe="103.45" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="2" ClaveProdServ="90101500" ClaveUnidad="E48" Descripcion="Pizzas" Importe="560.34" ObjetoImp="02" ValorUnitario="280.17">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="560.34" Importe="89.65" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="8" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="JA Jugos y Aguas" Importe="517.24" ObjetoImp="02" ValorUnitario="64.66">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="517.24" Importe="82.76" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="4" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="R Refrescos" Importe="241.38" ObjetoImp="02" ValorUnitario="60.34">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="241.38" Importe="38.62" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="3" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="R Refrescos" Importe="181.03" ObjetoImp="02" ValorUnitario="60.34">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="181.03" Importe="28.96" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="2" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="R Refrescos" Importe="120.69" ObjetoImp="02" ValorUnitario="60.34">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="120.69" Importe="19.31" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+        <cfdi:Concepto Cantidad="1" ClaveProdServ="90101500" ClaveUnidad="H87" Descripcion="R Refrescos" Importe="56.03" ObjetoImp="02" ValorUnitario="56.03">
+            <cfdi:Impuestos>
+                <cfdi:Traslados>
+                    <cfdi:Traslado Base="56.03" Importe="8.96" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+                </cfdi:Traslados>
+            </cfdi:Impuestos>
+        </cfdi:Concepto>
+    </cfdi:Conceptos>
+    <cfdi:Impuestos TotalImpuestosTrasladados="1150.87">
+        <cfdi:Traslados>
+            <cfdi:Traslado Base="7193.13" Importe="1150.87" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa"/>
+        </cfdi:Traslados>
+    </cfdi:Impuestos>
+    <cfdi:Complemento><tfd:TimbreFiscalDigital FechaTimbrado="2025-10-02T16:35:43" NoCertificadoSAT="00001000000700047508" RfcProvCertif="EME000602QR9" SelloCFD="O6Bk15ebOldee9d51ojWuJ9uubSUVZtXrs5P2I2FoyncEUzy4vUbF52ObGlo+1hVR24A+ZYs8/R96qvfKFPYuR0nhj/4IZ96Vo/S67sf2xmPEzDLgC2o+CmjDNmjZK0ptq4JQJzAoDoVCoBtb6TelUHbhPvUhUs2CnwV6TenEsLaog1m1KXTLk9rZGVgmDNqMXvi5GXMZu7jRR8hueVdAoPUEchRJtr9V+ecohNs4E5ortSspoABI4+4St5yJZl7T9HLk3pxq7aF3r6YSWDarHNu5CMLa27jG5kIYwqZVZosveAFWB9wEMyHw8gQvro9NtOXzsvLB5JAqEaA+tEuEA==" SelloSAT="TPwbOPFGTX3KHQo+8LC9YpvbOPR1+W3m1X4j7kiKDvHL2lBWfr4QAE6mAgM0kD1/omTz+vhLm62bJKaEtAgRTCWE6PO4u4fmAq9B7tOHFddAAzDruCjR7Js8UqFss2CB2uJLbMlmw+7T10xKm4Bp1U4/m84XSwntspAoaKpxYX8RkDloe7wwZHxWPvHuD2GwuNtb6In9onlrB1iY7MJDo0F+aTPxoRWvgfVzwYYJyL7pLkH5VIuqUgNy9CFaa7meyDwPhD9Xh5cXTikjed+TCokbv0RGTqYTJB7zNdpO5FsqlOfp+K0pDS1Tq9dc6dyrR3nRXvNsFIJDeOmZ8bAUHQ==" UUID="68E6D6DC-9FDE-11F0-966F-730830C4E4BA" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd"/></cfdi:Complemento><cfdi:Addenda>
+        <customized xmlns="http://repository.edicomnet.com/schemas/mx/cfd/addenda" xs:schemaLocation="http://repository.edicomnet.com/schemas/mx/cfd/addenda http://repository.edicomnet.com/schemas/mx/cfd/addenda/customized.xsd">
+            <Alboa>
+                <Cabecera FolioOracle="231688" Monto="8344" SerieTicket="1D83B85B-A662-43B4-B737-E265D1438F4D" fechaTicket="01/10/2025" nombreComplejo="Alboa Santa Fe" numComplejoTicket="2010239" numeroTicket="10775"/>
+            </Alboa>
+        </customized>
+    </cfdi:Addenda></cfdi:Comprobante>

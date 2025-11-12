@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xsi:schemaLocation="http://www.sat.gob.mx/cfd/3 http://www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cfdi="http://www.sat.gob.mx/cfd/3" Version="3.3" Serie="R152" Folio="4819" Fecha="2022-10-03T10:14:31" Sello="M/aXTAzO8C+aLmw+7362tUh43nSmJxDdT9549JZZUpnkxc47Zoh/Xf82pMOWSgBIaXlHKBzj1R2jpSc08B3UxfKH+WM+jO1UBIX/bgWlllLmyj9knfrdmHIugx51gMu3lOc+xEcBdPE34+LMnfWCKTmtr6BVQLaXiodTCZ2czIBJSMgJRzreOobu/dxmRQ06FH+6YObjpg2N2vz4IwS1VXBFgLnh/eQvT3BOkpE2RDiNQIvgUvMs7ngfh/ElDn0gLKqfcWcUFKn86hPGlzVPwmMvTlJOntCAOuRoRkQUzeSnxaY9PKFGzEkJhSKLi6T9EPzo/6C1GgmZfcXYJ8wa/w==" FormaPago="01" NoCertificado="00001000000501361436" Certificado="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" SubTotal="139.66" Moneda="MXN" TipoCambio="1" Total="162.00" TipoDeComprobante="I" MetodoPago="PUE" LugarExpedicion="45019">
+  <cfdi:Emisor Rfc="ICR9305317G4" Nombre="ICR SA DE CV" RegimenFiscal="601" />
+  <cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="90101500" Cantidad="1.000000" ClaveUnidad="E48" Unidad="EA" Descripcion="Consumo del ticket 42860655141339 con fecha de expedición 28/09/2022." ValorUnitario="139.655171" Importe="139.655171">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="139.655163" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="22.344826" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="22.34">
+    <cfdi:Traslados>
+      <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="22.344826" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital UUID="4a72f976-2332-463f-812a-9935a32b8fd0" FechaTimbrado="2022-10-03T12:14:32" Version="1.1" SelloCFD="M/aXTAzO8C+aLmw+7362tUh43nSmJxDdT9549JZZUpnkxc47Zoh/Xf82pMOWSgBIaXlHKBzj1R2jpSc08B3UxfKH+WM+jO1UBIX/bgWlllLmyj9knfrdmHIugx51gMu3lOc+xEcBdPE34+LMnfWCKTmtr6BVQLaXiodTCZ2czIBJSMgJRzreOobu/dxmRQ06FH+6YObjpg2N2vz4IwS1VXBFgLnh/eQvT3BOkpE2RDiNQIvgUvMs7ngfh/ElDn0gLKqfcWcUFKn86hPGlzVPwmMvTlJOntCAOuRoRkQUzeSnxaY9PKFGzEkJhSKLi6T9EPzo/6C1GgmZfcXYJ8wa/w==" NoCertificadoSAT="00001000000505563741" SelloSAT="BMjLjyx6ZwpTv2l7coXPYbB36wlpywkyhSlROIMfdlr+e6EHxplGt6pWuZEixEl+vTCe+AF9lD6fZNgSm0NrI/4F4n7mmJrWDZpais6wDff51Jaun6A01TvhZi2594lHVz1d01BNGj6azUPZL0U7qyKiJ/hhJqubrDoqIDJIP48zVaRz4GpiFzo2KKTXLHi02z5jyNUP6HxcgIBTYcNYp3UBXBnr83QaCwnvEJYQXUM32r2e0NuZoAQGKeI2UOIEIGtBSB8+keOm89v/CICSTuf2QG/fKUHGOYSX+C8IiX0P7rz5D4zJClOOzmPstsjy6WqVVFryjPFFE6woel2EUQ==" RfcProvCertif="MIS1112095W0" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" />
+  </cfdi:Complemento>
+  <cfdi:Addenda xmlns:ecfd="http://www.edxsolutions.com/schemas/strict" xsi:schemaLocation="http://www.edxsolutions.com/schemas/strict http://www.edxsolutions.com/schemas/strict/ecfd.xsd">
+    <ecfd:ECFD version="1.0">
+      <ecfd:Documento ID="T33R1524819">
+        <ecfd:Encabezado>
+          <ecfd:IdDoc>
+            <ecfd:NroAprob>62022</ecfd:NroAprob>
+            <ecfd:AnoAprob>2022</ecfd:AnoAprob>
+            <ecfd:Tipo>33</ecfd:Tipo>
+            <ecfd:Serie>R152</ecfd:Serie>
+            <ecfd:Folio>4819</ecfd:Folio>
+            <ecfd:Estado>ORIGINAL</ecfd:Estado>
+            <ecfd:FechaEmis>2022-10-03T10:14:31</ecfd:FechaEmis>
+            <ecfd:FormaPago>PUE</ecfd:FormaPago>
+            <ecfd:MedioPago>01</ecfd:MedioPago>
+            <ecfd:LugarExpedicion>45019</ecfd:LugarExpedicion>
+            <ecfd:FechaFolioFiscalOrig>0001-01-01T00:00:00</ecfd:FechaFolioFiscalOrig>
+            <ecfd:MontoFolioFiscalOrig>0</ecfd:MontoFolioFiscalOrig>
+          </ecfd:IdDoc>
+          <ecfd:ExEmisor>
+            <ecfd:RFCEmisor>ICR9305317G4</ecfd:RFCEmisor>
+            <ecfd:NmbEmisor>ICR SA DE CV</ecfd:NmbEmisor>
+            <ecfd:DomFiscal>
+              <ecfd:Calle>PASEO DE LOS HEROES</ecfd:Calle>
+              <ecfd:NroExterior>9911</ecfd:NroExterior>
+              <ecfd:NroInterior>B</ecfd:NroInterior>
+              <ecfd:Colonia>ZONA URBANA RIO TIJUANA</ecfd:Colonia>
+              <ecfd:Localidad>TIJUANA</ecfd:Localidad>
+              <ecfd:Municipio>TIJUANA</ecfd:Municipio>
+              <ecfd:Estado>BAJA CALIFORNIA</ecfd:Estado>
+              <ecfd:Pais>MEX</ecfd:Pais>
+              <ecfd:CodigoPostal>22010</ecfd:CodigoPostal>
+            </ecfd:DomFiscal>
+            <ecfd:LugarExped>
+              <ecfd:Calle>Carretera Guadalajara a Nogales</ecfd:Calle>
+              <ecfd:NroExterior>4880</ecfd:NroExterior>
+              <ecfd:Colonia>San Juan Ocotlan</ecfd:Colonia>
+              <ecfd:Municipio>Guadalajara</ecfd:Municipio>
+              <ecfd:Estado>Jalisco</ecfd:Estado>
+              <ecfd:Pais>MEX - México</ecfd:Pais>
+              <ecfd:CodigoPostal>45019</ecfd:CodigoPostal>
+            </ecfd:LugarExped>
+          </ecfd:ExEmisor>
+          <ecfd:ExReceptor>
+            <ecfd:RFCRecep>LSO171005E72</ecfd:RFCRecep>
+            <ecfd:NmbRecep>LDR SOLUTIONS</ecfd:NmbRecep>
+            <ecfd:UsoCFDI>G03</ecfd:UsoCFDI>
+            <ecfd:DomFiscalRcp>
+              <ecfd:Calle>Carretera La Escondida</ecfd:Calle>
+              <ecfd:NroExterior>488</ecfd:NroExterior>
+              <ecfd:Colonia>Huertos Familiares San Pedro</ecfd:Colonia>
+              <ecfd:Localidad>Lagos de Moreno</ecfd:Localidad>
+              <ecfd:Municipio>Lagos de Moreno</ecfd:Municipio>
+              <ecfd:Estado>JAL</ecfd:Estado>
+              <ecfd:Pais>MEX</ecfd:Pais>
+              <ecfd:CodigoPostal>47472</ecfd:CodigoPostal>
+            </ecfd:DomFiscalRcp>
+          </ecfd:ExReceptor>
+          <ecfd:Totales>
+            <ecfd:Moneda>MXN</ecfd:Moneda>
+            <ecfd:FctConv>1</ecfd:FctConv>
+            <ecfd:SubTotal>139.66</ecfd:SubTotal>
+            <ecfd:MntDcto>0.00</ecfd:MntDcto>
+            <ecfd:MntImp>22.34</ecfd:MntImp>
+            <ecfd:VlrPagar>162.00</ecfd:VlrPagar>
+            <ecfd:VlrPalabras>(Ciento sesenta y dos pesos 00/100 M.N.)</ecfd:VlrPalabras>
+          </ecfd:Totales>
+          <ecfd:ExImpuestos>
+            <ecfd:TipoImp>002</ecfd:TipoImp>
+            <ecfd:TipoFactor>Tasa</ecfd:TipoFactor>
+            <ecfd:TasaImp>0.160000</ecfd:TasaImp>
+            <ecfd:MontoImp>22.344826</ecfd:MontoImp>
+          </ecfd:ExImpuestos>
+        </ecfd:Encabezado>
+        <ecfd:Detalle>
+          <ecfd:NroLinDet>1</ecfd:NroLinDet>
+          <ecfd:DscLang>ES</ecfd:DscLang>
+          <ecfd:ClaveProdServ>90101500</ecfd:ClaveProdServ>
+          <ecfd:DscItem>Consumo del ticket 42860655141339 con fecha de expedición 28/09/2022.</ecfd:DscItem>
+          <ecfd:QtyItem>1.000000</ecfd:QtyItem>
+          <ecfd:ClaveUnidad>E48</ecfd:ClaveUnidad>
+          <ecfd:UnmdItem>EA</ecfd:UnmdItem>
+          <ecfd:PrcBrutoItem>139.655171</ecfd:PrcBrutoItem>
+          <ecfd:PrcNetoItem>139.655171</ecfd:PrcNetoItem>
+          <ecfd:DescuentoMonto>0.000000</ecfd:DescuentoMonto>
+          <ecfd:ImpuestosDet>
+            <ecfd:TipoImp>002</ecfd:TipoImp>
+            <ecfd:TasaImp>0.160000</ecfd:TasaImp>
+            <ecfd:MontoImp>22.344826</ecfd:MontoImp>
+            <ecfd:MontoBaseImp>139.655163</ecfd:MontoBaseImp>
+            <ecfd:TipoFactor>Tasa</ecfd:TipoFactor>
+          </ecfd:ImpuestosDet>
+          <ecfd:MontoNetoItem>139.655171</ecfd:MontoNetoItem>
+        </ecfd:Detalle>
+        <ecfd:TimeStamp>2022-10-03T12:14:31</ecfd:TimeStamp>
+      </ecfd:Documento>
+      <ecfd:Personalizados>
+        <ecfd:campoString name="Personalizado01">MEX - México</ecfd:campoString>
+        <ecfd:campoString name="Personalizado02">Jalisco</ecfd:campoString>
+        <ecfd:campoString name="Personalizado03">45019</ecfd:campoString>
+        <ecfd:campoString name="Personalizado04" />
+        <ecfd:campoString name="Personalizado05" />
+        <ecfd:campoString name="Personalizado06" />
+        <ecfd:campoString name="Personalizado07" />
+        <ecfd:campoString name="Personalizado08" />
+        <ecfd:campoString name="Personalizado09">contribuyente</ecfd:campoString>
+        <ecfd:campoString name="Personalizado10" />
+        <ecfd:campoString name="Personalizado11" />
+        <ecfd:campoString name="Personalizado12" />
+        <ecfd:campoString name="Personalizado13" />
+        <ecfd:campoString name="Personalizado14" />
+        <ecfd:campoString name="Personalizado15" />
+        <ecfd:campoString name="Personalizado16" />
+        <ecfd:campoString name="Personalizado17" />
+        <ecfd:campoString name="Personalizado18" />
+        <ecfd:campoString name="Personalizado19" />
+        <ecfd:campoString name="Personalizado20" />
+        <ecfd:campoString name="Personalizado21" />
+        <ecfd:campoString name="Personalizado22" />
+        <ecfd:campoString name="Personalizado23" />
+        <ecfd:campoString name="Personalizado24" />
+        <ecfd:campoString name="Personalizado25" />
+        <ecfd:campoString name="Personalizado26" />
+        <ecfd:campoString name="Personalizado27" />
+        <ecfd:campoString name="Personalizado28" />
+        <ecfd:campoString name="Personalizado29" />
+        <ecfd:campoString name="Personalizado30" />
+        <ecfd:campoString name="Personalizado31" />
+        <ecfd:campoString name="NumeroTicket">42860655141339</ecfd:campoString>
+        <ecfd:campoString name="TotalRef">162.00</ecfd:campoString>
+        <ecfd:campoString name="Propina">0.0000</ecfd:campoString>
+        <ecfd:campoString name="Email">rh@ldrsolutions.com.mx</ecfd:campoString>
+        <ecfd:campoString name="Fuente">pticket33</ecfd:campoString>
+        <ecfd:campoString name="RegimenFiscal">601</ecfd:campoString>
+        <ecfd:campoString name="LugarDeExpedicion">45019</ecfd:campoString>
+      </ecfd:Personalizados>
+    </ecfd:ECFD>
+  </cfdi:Addenda>
+</cfdi:Comprobante>

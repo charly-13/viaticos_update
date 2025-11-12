@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Certificado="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" CondicionesDePago="CONTADO" Exportacion="01" Fecha="2025-10-13T17:35:21" Folio="68279" FormaPago="01" LugarExpedicion="83137" MetodoPago="PUE" Moneda="MXN" NoCertificado="00001000000717412031" Sello="YFD8pMaCfVLKJzxOEuyWIhRAl9cJLKJ8lPq9aAxwqITfP0ucZvOj2csZmwhtsGthE9cQmKx5z4YafbTzmNBYpEzNiWJipovKqaoUjDrthYRqBE5/e+ux/wiMgXExDSYuFAmj+YJ/t2EToLJObNmpreHMPvM8zSMtwpYTaghic6VrBbwf3OMWGfkWNlkjv3s9LAmO8CSecxhtU81n+4FRAJOfqEoJBIrF3RWL4y/J9ttX6nILehGwrStdVSwKbwGXZfIGBp74esadfYKDBnN81j6iJtrI1amMEEpw9L61abGXZBdgHX7Hu3J4Wu5jhnqdgB+Ei2s7V57tHw19lbz7/w==" Serie="M" SubTotal="74.14" TipoDeComprobante="I" Total="86.00" Version="4.0" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd">
+  <cfdi:Emisor Nombre="FERRETERIA LA RUMBA" RegimenFiscal="601" Rfc="FRU880930R72" />
+  <cfdi:Receptor DomicilioFiscalReceptor="47472" Nombre="LDR SOLUTIONS" RegimenFiscalReceptor="601" Rfc="LSO171005E72" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto Cantidad="1" ClaveProdServ="31162800" ClaveUnidad="H87" Descripcion="LLAVE COMBINADA 17 MM X 210 MM DE LARGO,PRETUL UnidadFiscal:H87" Importe="44.83" NoIdentificacion="21911" ObjetoImp="02" Unidad="Pieza" ValorUnitario="44.83">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="44.83" Importe="7.17" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto Cantidad="1" ClaveProdServ="31162800" ClaveUnidad="H87" Descripcion="LLAVE COMBINADA 1/2' X 170 MM DE LARGO,PRETUL UnidadFiscal:H87" Importe="29.31" NoIdentificacion="21884" ObjetoImp="02" Unidad="Pieza" ValorUnitario="29.31">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="29.31" Importe="4.69" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="11.86">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="74.14" Importe="11.86" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" FechaTimbrado="2025-10-13T18:31:26" NoCertificadoSAT="00001000000705928441" RfcProvCertif="PPD101129EA3" SelloCFD="YFD8pMaCfVLKJzxOEuyWIhRAl9cJLKJ8lPq9aAxwqITfP0ucZvOj2csZmwhtsGthE9cQmKx5z4YafbTzmNBYpEzNiWJipovKqaoUjDrthYRqBE5/e+ux/wiMgXExDSYuFAmj+YJ/t2EToLJObNmpreHMPvM8zSMtwpYTaghic6VrBbwf3OMWGfkWNlkjv3s9LAmO8CSecxhtU81n+4FRAJOfqEoJBIrF3RWL4y/J9ttX6nILehGwrStdVSwKbwGXZfIGBp74esadfYKDBnN81j6iJtrI1amMEEpw9L61abGXZBdgHX7Hu3J4Wu5jhnqdgB+Ei2s7V57tHw19lbz7/w==" SelloSAT="LtfGbIHlH8Iev+RWW3ntRm84PTvpJuvEeUqyNARmZ1cCt33Qnemi552HDi7P3zoq830sPDqYlkMBK+QA4m+HYAV1Dm0Dxur3zuAOJiuJuNcJGBfA6J/X7pzHdo6iBZdriWGvfnDLJXxf0pqFCkz8gKLUHFxP+5FZ/h353SME4c8ok1a7nrL4Yf79459SutpdEBhuefDiuwYPtTymcriDDCBOrjeos0LJhoyKfQqfGY5LnHFWfLAGqDGQvkK8GM761wSlkjlZZdHLVBC7odc3XJWaN3ln3H4wy8kLy60aeO8y/4WTCVt0VS7IxBbXnPYPd0em3Iyn8bqpZeqyRQTo6w==" UUID="B3145EB7-A1FB-4E42-854E-4B1BD9058C34" Version="1.1" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" />
+  </cfdi:Complemento>
+</cfdi:Comprobante>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Fecha="2025-10-08T16:43:06" Sello="KaXPzGXF0gAo5i60k1G255gv5HZfb2JcaOVADZBhfKKZFA+vKvoMFRroj1ku0UgPmYM65RKECAnEfvZeVisk2KUhyA2dJM5WInBcewVDr66ABWOaRj0bh7Zl0pHH7UncyuZ7R4oACkT3p5tqEHJrIJpKa2I08Rhfk5Ahj6HgjP3iairJxHLZN9oVFCuQJV6UIli3d6sQMxvywjAekZF3ulrhe5kqH5p5hZHfJvSJczmYe6RTLTWLy2azEo8FdwLpHxgtc95Nh0vozx+tbsx95tvqHNyeiMAKlYHnWhX85Y0N9dkUb9Pef1oytTXfN0oPu8lfvFp5O2KyAepACJAtvw==" FormaPago="04" NoCertificado="00001000000511634835" Certificado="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" SubTotal="160.35" Moneda="MXN" Total="184.01" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="98040" xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <cfdi:Emisor Rfc="GAFI771129H51" Nombre="ISMAEL GALVEZ FRAIRE" RegimenFiscal="626" />
+  <cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" DomicilioFiscalReceptor="47472" RegimenFiscalReceptor="601" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="90101501" Cantidad="1.0" ClaveUnidad="E48" Unidad="Unidad de servicio" Descripcion="Consumo de Alimentos.(01-10-25)" ValorUnitario="160.345" Importe="160.345000" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="160.345000" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="25.655200" />
+        </cfdi:Traslados>
+        <cfdi:Retenciones>
+          <cfdi:Retencion Base="160.345000" Impuesto="001" TipoFactor="Tasa" TasaOCuota="0.012500" Importe="2.004313" />
+        </cfdi:Retenciones>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="25.66" TotalImpuestosRetenidos="2.00">
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="001" Importe="2.00" />
+    </cfdi:Retenciones>
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="160.35" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="25.66" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="965A32F3-5913-4925-9B7D-6C538E4A7877" FechaTimbrado="2025-10-08T16:43:37" RfcProvCertif="SAT970701NN3" SelloCFD="KaXPzGXF0gAo5i60k1G255gv5HZfb2JcaOVADZBhfKKZFA+vKvoMFRroj1ku0UgPmYM65RKECAnEfvZeVisk2KUhyA2dJM5WInBcewVDr66ABWOaRj0bh7Zl0pHH7UncyuZ7R4oACkT3p5tqEHJrIJpKa2I08Rhfk5Ahj6HgjP3iairJxHLZN9oVFCuQJV6UIli3d6sQMxvywjAekZF3ulrhe5kqH5p5hZHfJvSJczmYe6RTLTWLy2azEo8FdwLpHxgtc95Nh0vozx+tbsx95tvqHNyeiMAKlYHnWhX85Y0N9dkUb9Pef1oytTXfN0oPu8lfvFp5O2KyAepACJAtvw==" NoCertificadoSAT="00001000000705250068" SelloSAT="HuVPLa+fnOuHzPvqKvdGBQxvatnA9BSaDjwhtydfzmHPHFsg8O3m9UKFGgOltTwd9YTwkBmk0Pem7HD0RUdDL/qZJvH7mAaGOTzrwWPeK8G/G3V4D6svSB4JCKPDmk9fTeSNq88Qjy8mwcgE1G2U9fgvAvdSkRV+JpNtsNUvEw1nD1SmLqTlyLA/P508mxJC6bxA0pAurpPMOYeatPzf/RmLhveBbM/cbVApTSC3tn0sSSripj/EQ99r/Bi24mSouSTYBniaJWHc6kHWWjE7vXkWJwR7ArGIt2Cp3iZvcs2ps0OMFITKwxfdolje1ucRZKGrn/KL07iw4dXKxS30hQ==" />
+  </cfdi:Complemento>
+</cfdi:Comprobante>

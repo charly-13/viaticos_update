@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="D" Folio="26231680" Fecha="2025-09-23T18:16:06" Sello="IZD+daHobB+p+r7s6dKDWS06IuljSWHrl4/zw44yJP3fwt7RtVTouXLGubNQXu7pENSYhXKnP87eiGccgXUnfcE2YfW/s25mK7Q6Lb/tV/9I4mzazS4/8jwUkXilI/hsbkyQ8U4itWn7eNmRfBqxp+WtLPdmn6dq2pa7yNjY2b0cUklVSDtqjAsLSfSsy8Om6NCAL/FeCDO3oTJ3hxAgB+DF+4RlhBT/Prxznn2P37Grl5Qx88xATavzRukuOWbPmCx6M8pdbgE1gQLc0tvvEBH1eqLQKQ2Y8CTK0Ujj2g+Jj6NzKCJIwz7dcfLYyNxiM46fZoQdtDg5U++GIVGhCA==" FormaPago="04" NoCertificado="00001000000704916875" Certificado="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" SubTotal="3997.77" Moneda="MXN" Total="4637.43" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="77504" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" xmlns:cfdi="http://www.sat.gob.mx/cfd/4">
+  <cfdi:Emisor Rfc="PRE100204N30" Nombre="PRICE RES" RegimenFiscal="601" />
+  <cfdi:Receptor Rfc="LSO171005E72" Nombre="LDR SOLUTIONS" DomicilioFiscalReceptor="47472" RegimenFiscalReceptor="601" UsoCFDI="G03" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="90121500" Cantidad="1" ClaveUnidad="E48" Descripcion="SERVICIO DE MEDIACIÓN PARA LA ADQUISICIÓN DE PAQUETE DE VIAJE HOSPEDAJE DEL 13 AL 14 DE AGOSTO DEL 2025 EN HOLIDAY INN &amp; SUITES AGUASCALIENTES" ValorUnitario="1332.59" Importe="1332.59" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1332.59" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="213.22" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="90121500" Cantidad="1" ClaveUnidad="E48" Descripcion="SERVICIO DE MEDIACIÓN PARA LA ADQUISICIÓN DE PAQUETE DE VIAJE HOSPEDAJE DEL 13 AL 14 DE AGOSTO DEL 2025 EN HOLIDAY INN &amp; SUITES AGUASCALIENTES" ValorUnitario="1332.59" Importe="1332.59" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1332.59" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="213.22" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="90121500" Cantidad="1" ClaveUnidad="E48" Descripcion="SERVICIO DE MEDIACIÓN PARA LA ADQUISICIÓN DE PAQUETE DE VIAJE HOSPEDAJE DEL 13 AL 14 DE AGOSTO DEL 2025 EN HOLIDAY INN &amp; SUITES AGUASCALIENTES" ValorUnitario="1332.59" Importe="1332.59" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1332.59" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="213.22" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="639.66">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="3997.77" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="639.66" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="c726d3af-45bc-476b-a9fa-b5d8ea20acb0" FechaTimbrado="2025-09-23T18:16:17" RfcProvCertif="LSO1306189R5" SelloCFD="IZD+daHobB+p+r7s6dKDWS06IuljSWHrl4/zw44yJP3fwt7RtVTouXLGubNQXu7pENSYhXKnP87eiGccgXUnfcE2YfW/s25mK7Q6Lb/tV/9I4mzazS4/8jwUkXilI/hsbkyQ8U4itWn7eNmRfBqxp+WtLPdmn6dq2pa7yNjY2b0cUklVSDtqjAsLSfSsy8Om6NCAL/FeCDO3oTJ3hxAgB+DF+4RlhBT/Prxznn2P37Grl5Qx88xATavzRukuOWbPmCx6M8pdbgE1gQLc0tvvEBH1eqLQKQ2Y8CTK0Ujj2g+Jj6NzKCJIwz7dcfLYyNxiM46fZoQdtDg5U++GIVGhCA==" NoCertificadoSAT="00001000000509846663" SelloSAT="YR5F9CiOFxFq/xaCeXUrNZ8a/X4pikdtmlNVjNwCWGIB71NirxU/t9awRXxEw7773hbQcQeaxPS1EVAIgyi4QcRibw19ZE3COj244+Lzvs2PGq1dCm28G6KlHmpUuz0mW8kD30gYeSTPKM+ZgL7khHf7m+ySEWlC4kGl96hlCHcEU0ARgFqWTatS7lf+kSqixiM32dox0VVjAYhLpBfCXotZOXycs8MElBCOp9gmiDB8X6Ps/Upe4fovFEoNjATy+1HWUZx5u0yEGqXZzEFSnz1CKtaoU+uNdHCgIrwRLAH2TmdydNQzFfwDWK3dFcmGc4laMvLdc9p07KsoDrdgvw==" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" />
+  </cfdi:Complemento>
+</cfdi:Comprobante>
